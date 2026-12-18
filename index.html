@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VibeBoost: richer colors in every game</title>
-<meta name="description" content="VibeBoost makes game colors pop. Boost saturation, stretch your resolution, and switch on automatically when Valorant opens. Free beta for Windows.">
+<meta name="description" content="VibeBoost makes game colors pop. Boost saturation, play stretched, copy pro settings and save clips. Free beta for Windows.">
 <meta name="theme-color" content="#15131c">
 <meta property="og:title" content="VibeBoost: richer colors in every game">
-<meta property="og:description" content="Boost saturation, stretch your resolution and auto-boost when Valorant opens. Free beta for Windows.">
+<meta property="og:description" content="Boost your colors, play stretched, copy pro settings. Free beta for Windows.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315131c'/%3E%3Cpath d='M12 20l20 30 20-30' fill='none' stroke='%23ff2e88' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -154,6 +154,7 @@
   .faq details p{margin-top:10px;color:#cfccdb;max-width:62ch}
   .faq h2{margin-bottom:24px}
   @media (max-width:820px){.steps{grid-template-columns:1fr}}
+  .soon{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 </style>
 </head>
 <body>
@@ -217,15 +218,15 @@
     <div class="feats">
       <article class="feat f1">
         <h3>Color</h3>
-        <p>Raise saturation for your whole screen, live, with one slider. Washed-out maps get their punch back.</p>
+        <p>Boost saturation up to 400%, plus brightness, contrast and gamma. Pick Vibrant, Competitive or Natural, and compare before and after live.</p>
       </article>
       <article class="feat f2">
         <h3>Stretched resolution</h3>
-        <p>Switch to a stretched resolution from inside the app, so you don't have to dig through Windows settings.</p>
+        <p>Play stretched at sizes like 1440x1080 or 1280x960, or enter your own. It applies only while your game is open, then switches back.</p>
       </article>
       <article class="feat f3">
         <h3>Pros</h3>
-        <p>Start from settings that competitive players like, then tweak them to suit your eyes.</p>
+        <p>See the sensitivity, DPI, resolution and crosshair codes of pro players in Valorant, Fortnite and Overwatch. Copy a Valorant crosshair code in one click.</p>
       </article>
     </div>
   </div>
@@ -246,7 +247,7 @@
   <div class="wrap">
     <div>
       <h2>Opens Valorant. Boosts itself.</h2>
-      <p>Turn on auto mode once. VibeBoost watches for Valorant and applies your colors when the game starts, then switches back when you close it.</p>
+      <p>VibeBoost detects Valorant, Fortnite and Overwatch, or any game you add, and turns on only while you play. Press Ctrl + Alt + V to switch it off from inside the game.</p>
     </div>
     <div class="panel" aria-label="Example of the auto mode settings">
       <div class="row"><span>Auto mode</span><span class="pill on">On</span></div>
@@ -258,10 +259,16 @@
 
 <section id="coming">
   <div class="wrap">
-    <h2>Coming next</h2>
+    <h2>Coming with the Steam version</h2>
     <div class="soon">
-      <div><h3>Crosshair overlay</h3><p>Put a crosshair on screen in any game.</p></div>
-      <div><h3>Clipping</h3><p>Save only your best kills as short clips, so recordings don't fill your drive.</p></div>
+      <div><h3>Instant clips</h3><p>Press Ctrl + Alt + C to save the last 15, 30 or 60 seconds as a small MP4. Your graphics card does the encoding, so your game keeps its frame rate.</p></div>
+      <div><h3>Clip library</h3><p>Play, rename, share or delete your clips. Paste a Discord webhook and new clips post to your channel.</p></div>
+      <div><h3>24 game pages</h3><p>Each page shows only the tools that work for that game.</p></div>
+      <div><h3>Game profiles</h3><p>Save colors and resolution per game. They switch on while that game runs.</p></div>
+      <div><h3>Pro gear</h3><p>The mouse, keyboard, mousepad, headset and monitor of every listed pro, with store links.</p></div>
+      <div><h3>Crosshair codes explained</h3><p>Color, outlines, dot and lines in plain words, with a zoomed preview.</p></div>
+      <div><h3>Compare and share</h3><p>Compare your setup with pros, profiles and community configs. Share yours as a code.</p></div>
+      <div><h3>Game news</h3><p>Patch notes and announcements from Steam, with dates and links.</p></div>
     </div>
   </div>
 </section>
@@ -269,12 +276,14 @@
 <section class="faq" id="faq">
   <div class="wrap">
     <h2>Questions</h2>
-    <details><summary>Is VibeBoost free?</summary><p>The beta is free. It includes Color, Stretched resolution and Pros.</p></details>
-    <details><summary>What does it do to my screen?</summary><p>It makes colors stronger while you play. You pick how strong, and you can compare with and without the boost at any time.</p></details>
-    <details><summary>Which systems does it run on?</summary><p>Windows only for now.</p></details>
-    <details><summary>Does it work with my game?</summary><p>Color boost is made for games. Auto mode currently watches for Valorant. Use the picture above to see how the boost looks on a game like yours.</p></details>
+    <details><summary>Is VibeBoost free?</summary><p>The beta is free. It has Color, Stretched resolution and Pros. The full version is coming to Steam.</p></details>
+    <details><summary>Does it touch my game?</summary><p>No. VibeBoost doesn't open, read or change game files or game memory. It changes your screen's colors and resolution through Windows.</p></details>
+    <details><summary>Does it work in fullscreen?</summary><p>It works in Windowed and Borderless (Windowed Fullscreen) modes. In exclusive Fullscreen the color boost doesn't apply, except gamma, which does.</p></details>
+    <details><summary>How do I turn it off?</summary><p>Click On in the app, press Ctrl + Alt + V, or right-click the icon near the clock and choose Exit. Your screen goes back to normal right away.</p></details>
+    <details><summary>Why does Windows say "Windows protected your PC"?</summary><p>The beta isn't code-signed yet. Click More info, then Run anyway.</p></details>
+    <details><summary>Which computers does it run on?</summary><p>Windows. The beta needs Windows 8 or newer. It works with NVIDIA, AMD and Intel graphics.</p></details>
+    <details><summary>Where do the pro settings come from?</summary><p>From ProSettings.net data.</p></details>
     <details><summary>Are the previews exact?</summary><p>They show the idea. How colors look in the end depends on your monitor and your settings.</p></details>
-    <details><summary>When will the crosshair overlay and clipping arrive?</summary><p>They're planned, with no date yet.</p></details>
   </div>
 </section>
 
@@ -284,12 +293,12 @@
     <div class="cta">
       <a class="btn" id="dl" href="#get">Download for Windows</a>
     </div>
-    <p class="note">Beta includes Color, Stretched resolution and Pros. Windows only for now.</p>
+    <p class="note">The beta has Color, Stretched resolution and Pros. Instant clips, game pages and more are coming to Steam. Needs Windows 8 or newer.</p>
   </div>
 </section>
 
 <footer>
-  <div class="wrap">VibeBoost &copy; 2026. Game names belong to their owners. VibeBoost is not affiliated with or endorsed by any of them.</div>
+  <div class="wrap">VibeBoost &copy; 2026. Game names belong to their owners. Pro settings come from ProSettings.net data. VibeBoost is not affiliated with Riot Games, Epic Games, Blizzard or any other game company.</div>
 </footer>
 
 <script>
@@ -307,6 +316,16 @@
     {n:'Roblox',t:'blocks',p:['#1f6fe0','#59a9ff','#bfe3ff','#fff3a0','#b8c0cc','#e23d3d','#7bd34f','#3a8a2a','#ffd23f']},
     {n:'Rocket League',t:'arena',p:['#0a1a4a','#2159d6','#12e0cf','#ffffff','#16286a','#ff8a1f','#1d8a5a','#0f4a33','#2d8cff']},
     {n:'League of Legends',t:'arena',p:['#10223a','#1c6a74','#c9a64a','#f5e6a8','#14344f','#2fb5a8','#3a7a4a','#1c3d26','#c9a64a']},
+    {n:'Rainbow Six Siege',t:'city',x:1,p:['#2a2f3a','#5a6270','#9aa3ad','#e8e2c8','#222831','#c9372c','#6b6f73','#2b2d30','#d9a441']},
+    {n:'PUBG',t:'island',p:['#6b8fb0','#a9c4d6','#e4dcc3','#f1e6b8','#6f7f5a','#7d9a4e','#9a8a62','#5d5238','#8a6a3a']},
+    {n:'Escape from Tarkov',t:'city',x:1,p:['#1c2220','#3a4640','#7d8472','#cfc9a0','#161b19','#4a5a44','#4d4f42','#22241e','#7b6a3a']},
+    {n:'The Finals',t:'arena',p:['#1a0b2e','#6a1b9a','#ff7a18','#ffe08a','#2a1245','#ff5a00','#3a2a6a','#150a2a','#12e0cf']},
+    {n:'Battlefield 6',t:'city',x:1,p:['#3d5a80','#98b6c9','#e9d9b2','#fff0c0','#44525a','#8a6e4b','#8b7d5c','#4a4231','#5b6b4a']},
+    {n:'Destiny 2',t:'city',x:1,p:['#1a1450','#5a3fb0','#e0a3ff','#fff1c0','#241a66','#8a5cff','#3a6a9a','#162a4a','#ffd23f']},
+    {n:'Halo Infinite',t:'island',p:['#2c5a3a','#6fa87a','#cfe8b0','#ffffc0','#1f4a3a','#7bd34f','#3a8a6a','#1a4030','#c9a64a']},
+    {n:'Team Fortress 2',t:'arena',p:['#3a6ea8','#e0a060','#f4d9a0','#fff0b0','#8a4a2a','#c4472b','#a8754a','#5a3a22','#c4472b']},
+    {n:'Dota 2',t:'arena',p:['#1a2a1a','#3a5a2a','#8aa84a','#e8e0a0','#1c3a1c','#c4372b','#4a7a2a','#1f3a15','#c9a64a']},
+    {n:'GTA V',t:'city',p:['#1e5fbf','#ff9f4a','#ffd9a0','#fff4c0','#a04a2a','#2fb5a8','#4a4a55','#1f1f26','#ff2e88']},
     {n:'Any other game',t:'island',p:['#2b2f6e','#4a6fd8','#a6e1ff','#ffd23f','#1f2350','#12e0cf','#2b9aa0','#103a52','#ff2e88']}
   ];
 
@@ -378,7 +397,7 @@
 
   function scene(g,u){ return base(g.p,u)+T[g.t](g.p,u,g.x)+hud(); }
   function slug(n){ return n.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); }
-  var SUGGEST=[220,200,180,240,190,260,230,170,180,170,190,200], custom=false;
+  var SUG={'Valorant':220,'Counter-Strike 2':200,'Fortnite':180,'Apex Legends':240,'Overwatch 2':190,'Call of Duty':260,'Marvel Rivals':230,'Minecraft':170,'Roblox':180,'Rocket League':170,'League of Legends':190,'Rainbow Six Siege':220,'PUBG':220,'Escape from Tarkov':250,'The Finals':200,'Battlefield 6':220,'Destiny 2':200,'Halo Infinite':200,'Team Fortress 2':190,'Dota 2':190,'GTA V':200,'Any other game':200}, custom=false;
   function setShot(src){
     ['scene-b','scene-f'].forEach(function(id){
       document.getElementById(id).innerHTML='<image href="'+src+'" x="0" y="0" width="1600" height="800" preserveAspectRatio="xMidYMid slice"/>';
@@ -394,8 +413,8 @@
     probe.src='shots/'+slug(g.n)+'.jpg';
   }
   function setPreset(i){
-    sat.value=SUGGEST[i]; setSat();
-    document.getElementById('preset').textContent='Starting boost for '+GAMES[i].n+': '+SUGGEST[i]+'%';
+    var v=SUG[GAMES[i].n]||200; sat.value=v; setSat();
+    document.getElementById('preset').textContent='Starting boost for '+GAMES[i].n+': '+v+'%';
   }
 
   // game picker
